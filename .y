@@ -1,8 +1,5 @@
--- ALPHA PASTE
--- Your code. Your control.
 
-local message = "Hello, world!"
-print(message)
+
 -- =========================================================
 -- ⛩️ ALPHA EMPIRE V2 (FULL FIXED + ALPHA EMPIRE TAB) - PART 1 OF 3
 -- =========================================================
