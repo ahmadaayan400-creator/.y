@@ -679,8 +679,6 @@ btn("DOG PAWS 🐾", P.P1, function() startTroll("dogpaws") end)
 btn("SEREER 😢", P.P1, function() startTroll("sereer") end)
 btn("AEROPLANE ✈️", P.P1, function() startTroll("aeroplane") end)
 btn("BUTTER PAWS 🦋", P.P1, function() startTroll("butterpaws") end)
-btn("LOVE 😍", P.P1, function() loadScript("https://pastebin.com/raw/89740248756697") end)
-btn("KISS 💋", P.P1, function() loadScript("https://pastebin.com/raw/112078433891854") end)
 btn("STOP TROLL 💢", P.P1, function() 
     Config.CurrentTroll = nil
     local hum = _G.getHum()
@@ -721,13 +719,13 @@ createCreditLine("⛩️ ALPHA EMPIRE CREDIT ⛩️", Color3.fromRGB(0, 255, 220
 createCreditLine("", Color3.fromRGB(255, 255, 255), 4)
 createCreditLine("💢 MADE BY — AE_MAX X U 👺", Color3.fromRGB(255, 215, 0), 11, true)
 createCreditLine("💤 SNAP — snapuser78432", Color3.fromRGB(200, 200, 255), 10)
-createCreditLine("😞 INSTA — 🙂", Color3.fromRGB(200, 200, 255), 10)
+createCreditLine("😞 INSTA — ae._.maxu", Color3.fromRGB(200, 200, 255), 10)
 createCreditLine("🌚 ROBLOX — @mr_king7809", Color3.fromRGB(200, 200, 255), 10)
 createCreditLine("──────────────────────", Color3.fromRGB(100, 100, 150), 8)
 createCreditLine("🗡️ HELPER X LEADER ⛩️", Color3.fromRGB(0, 255, 180), 11, true)
 createCreditLine("⚔️ HELPER — AAYANZZ", Color3.fromRGB(255, 180, 220), 10, true)
 createCreditLine("👀 SNAP — AAYANZZ123", Color3.fromRGB(200, 200, 255), 10)
-createCreditLine("🙂 INSTA — ✖️", Color3.fromRGB(200, 200, 255), 10)
+createCreditLine("🙂 INSTA — ae._.aayanzz", Color3.fromRGB(200, 200, 255), 10)
 createCreditLine("⛩️ ROBLOX — AAYAN_ZZZZ", Color3.fromRGB(200, 200, 255), 10)
 createCreditLine("━━━━━━━━━━━━━━━━━━", Color3.fromRGB(100, 100, 150), 8)
 createCreditLine("👺 TOH DER KIS BAAT KI, MERE CHIETOO AAG LAGA DO 🔥", Color3.fromRGB(255, 80, 80), 10, true)
@@ -737,14 +735,48 @@ createCreditLine("⚡ ALPHA EMPIRE — ON TOP ⛩️", Color3.fromRGB(255, 255, 
 -- 🌪️ TAB 3: FAKEOUT
 -----------------------------------------------------------
 btn("PROTECT SHIELD", P.P3, function() loadScript("https://gist.githubusercontent.com/hellovivo55698-lgtm/5bff445deb37d9c0650eefd12af6f1d0/raw/48a30385839ec9e2bd966ef98c9ef2b081f88670/MEAW") end)
+
 btn("2", P.P3, function() loadScript("https://pastebin.com/raw/c3R861CE") end)
+
 btn("FLING", P.P3, function() loadScript("https://pastebin.com/raw/dGgHDVkx") end)
+
 btn("VOIDSTRIKER 🗿", P.P3, function() loadScript("https://pastebin.com/raw/c3R861CE") end)
+
 btn("AURA GLITCH 🎭", P.P3, function() loadScript("https://pastebin.com/raw/Uq7htgyG") end)
+
 btn("FAKEOUT 1 🌚", P.P3, function() loadScript("https://pastebin.com/raw/67KEqzjv") end)
+
 btn("FAKEOUT 2 🗿", P.P3, function() loadScript("https://pastebin.com/raw/meJYGz4a") end)
+
 btn("FAKEOUT 3🤬", P.P3, function() loadScript("https://pastebin.com/raw/y8H6TqE6") end)
 
+btn("ULTIMATE FAKEOUT 👺👀", P.P3, function() loadScript("https://pastebin.com/raw/X0ehhyKc") end)
+
+btn("VOID FALLER 🕳️", P.P3, function() loadScript("https://pastefy.app/m48WKxUJ/raw") end)
+
+btn("SNAKE FAKEOUT 🐍", P.P3, function() loadScript("https://pastebin.com/raw/6G05EvDE") end)
+
+btn("FAKEOUT + ANTI BANG 😎", P.P3, function() loadScript("https://pastebin.com/raw/bDSvuPb4") end)
+
+btn("VOIDSTRIKER 🗿", P.P3, function() loadScript("https://pastebin.com/raw/c3R861CE") end)
+
+btn("🪐 LOW GRAVITY", P.P3, function() workspace.Gravity = 15 end)
+
+btn("🌌 ZERO GRAVITY", P.P3, function() workspace.Gravity = 0 end)
+
+btn("🌍 NORMAL GRAVITY", P.P3, function() workspace.Gravity = 196.2 end)
+
+btn("AURA GLOW 🌟", P.P3, function() loadScript("https://pastebin.com/raw/SEEgQyMg") end)
+
+btn("PATROL👽", P.P3, function() loadScript("https://pastebin.com/raw/XhKJMEqj") end)
+
+btn("PATROL V2 👽", P.P3, function() loadScript("https://pastebin.com/raw/QZgf1Veu") end)
+
+btn("VOID WALKER ✨👀", P.P3, function() loadScript("https://pastefy.app/RdQmPLSO/raw") end)
+
+btn("TELEPORTER V1 👾", P.P3, function() loadScript("https://pastebin.com/raw/EUSknnAF") end)
+
+btn("TELEPORTER V2 👾", P.P3, function() loadScript("https://pastebin.com/raw/216FSAFS") end)
 -----------------------------------------------------------
 -- 🌀 TAB 4: SPAM
 -----------------------------------------------------------
@@ -755,7 +787,10 @@ btn("SEC CUSTOM SPAM 💥", P.P4, function() loadScript("https://pastebin.com/ra
 btn("ALPHA SPAM 👾", P.P4, function() loadScript("https://pastebin.com/raw/d5kpB5Dj") end)
 btn("3️⃣ TARGET SPAM", P.P4, function() loadScript("https://pastebin.com/raw/wwHsSEv2") end)
 btn("FORBID 🚫☣️", P.P4, function() loadScript("https://gist.githubusercontent.com/forbidtherobloxscripter/3e1a67cdf3f22192307218825c8469ea/raw/d16fabac096433b08eb63170274af33c8345603e/fm%25201.5.txt") end)
-
+btn("2 TARGET SPAM 🎯", P.P4, function() loadScript("https://pastebin.com/raw/T71436Kd") end)
+btn("ROAST SPAMMER 🔥", P.P4, function() loadScript("https://pastebin.com/raw/crWrmZMT") end)
+btn("ROAST SPAMMER 2 💀", P.P4, function() loadScript("https://pastebin.com/raw/BUpdET3L") end)
+btn("5 TARGET SPAM 👾", P.P4, function() loadScript("https://pastefy.app/VUD8pvut/raw") end)
 -----------------------------------------------------------
 -- 💥 TAB 5: BANG
 -----------------------------------------------------------
@@ -763,6 +798,7 @@ btn("BACK BANG 🕸️", P.P5, function() loadScript("https://pastefy.app/wdF0Iu
 btn("BANG PANEL 💀", P.P5, function() loadScript("https://pastebin.com/raw/vz2KXR3s") end)
 btn("FACE BANG 👻", P.P5, function() loadScript("https://pastebin.com/raw/y5S28PKH") end)
 btn("MULTI BANG 😫", P.P5, function() loadScript("https://pastebin.com/raw/FrDEuATX") end)
+btn("MUTTHI PANEL 💦", P.P5, function() loadScript("") end)
 
 -----------------------------------------------------------
 -- ✨ TAB 6: EXTRA
@@ -776,6 +812,16 @@ btn("SKY DESTROY 🪓", P.P6, function() loadScript("https://rawscripts.net/raw/
 btn("INFINITE YIELD ♾️", P.P6, function() loadScript("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source") end)
 btn("FLY PANEL 🕊️", P.P6, function() loadScript("https://pastebin.com/raw/Fwq2iUFC") end)
 btn("OUTFIT BREAKER", P.P6, function() loadScript("https://pastebin.com/raw/qL5yNPtq") end)
+btn("EXECUTOR 😾", P.P6, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Zz-EXECUTOR-/refs/heads/main/executor.lua") end)
+btn("AAYAN EMOTE (BEST)", P.P6, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-EMOTE-/refs/heads/main/AAYAN_EMOTE.lua") end)
+btn("SPECIAL MODES 😋", P.P6, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Modes-/main/ALPHA_MODES_S.lua") end)
+btn("FOV VIEW 👁️", P.P6, function() loadScript("https://pastefy.app/wBDTCnNa/raw") end)
+btn("DRONE CONTROLLER 🚁", P.P6, function() loadScript("https://pastebin.com/raw/0Uc7CA86") end)
+btn("AURA GLITCH 🎭 2", P.P6, function() loadScript("https://pastebin.com/raw/Uq7htgyG") end)
+btn("OUTFIT REVELER V3😈", P.P6, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Reveal-/main/AAYAN%20OUTFIT%20V4.lua") end)
+btn("FAKE CHAT ☠️", P.P6, function() loadScript("https://pastebin.com/raw/96AH9Dcr") end)
+btn("TRAIL 🏳️‍🌈", P.P6, function() loadScript("https://pastebin.com/raw/xhXTB61N") end)
+btn("AUTO CLICKER ↗️", P.P6, function() loadScript("https://pastebin.com/raw/4b3HeU6Q") end)
 -- =========================================================
 -- ⛩️ ALPHA EMPIRE V2 (FULL FIXED + ALPHA EMPIRE TAB) - PART 3 OF 3
 -- =========================================================
@@ -807,11 +853,27 @@ btn("ANTI BANG 🛡️", P.P7, function() loadScript("https://pastebin.com/raw/d
 -----------------------------------------------------------
 -- 🎮 TAB 8: GAME
 -----------------------------------------------------------
-btn("TIC TAC TOE", P.P8, function() loadScript("https://pastebin.com/raw/ZYPzKzBF") end)
-btn("JET DEFENDER", P.P8, function() loadScript("https://pastebin.com/raw/KEjtCtpP") end)
+btn("TIC TAC TOE 🎮", P.P8, function() loadScript("https://pastebin.com/raw/r4DyGkWT") end)
+
+btn("JET DEFENDER ✈️", P.P8, function() loadScript("https://pastebin.com/raw/KEjtCtpP") end)
+
 btn("CANDY BOM 💥", P.P8, function() loadScript("https://pastebin.com/raw/tTCmn7FS") end)
-btn("FLAPPY BIRD 🐦", P.P8, function() loadScript("https://pastebin.com/raw/BNqYv7N6") end)
-btn("CANDY CRUSH 🍭", P.P8, function() loadScript("https://pastebin.com/raw/gSW5NzsZ") end)
+
+btn("FLAPPY BIRD 🐦", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/FLAPPY-BIRD-/main/AAYAN_V3_FLAPPY_BIRD.lua") end)
+
+btn("CANDY CRUSH 🍭", P.P8, function() loadScript("https://pastebin.com/raw/DU4rLjrK") end)
+
+btn("BALL BOUNCE ⚽", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Aayann/main/Alpha_Boat_Bounce_V1.lua") end)
+
+btn("MEMORY CARD 🟨", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/MEMORY-GAME-/refs/heads/main/Aayan_Memory.lua") end)
+
+btn("REACTION MASTER 🔴", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Reaction-/refs/heads/main/Aayan_Reaction_Master.lua") end)
+
+btn("BLOCK BLAST 💠", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Block-blast/refs/heads/main/Aayan_Block_Blast.lua") end)
+
+btn("FEED THE SNAKE 🐍", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Snake-master-/refs/heads/main/Aayan_Snake_Master.lua") end)
+
+btn("CIRCUIT MASTER ⚡", P.P8, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Circuit-/refs/heads/main/Aayan_Circuit_Connect.lua") end)
 
 -----------------------------------------------------------
 -- 🎵 TAB 9: MUSIC PLAYER
@@ -864,12 +926,11 @@ setupPhonkTab(P.P11)
 -----------------------------------------------------------
 -- ⛩️ TAB 12: ALPHA EMPIRE
 -----------------------------------------------------------
-btn("ALPHA HISTORY 📜", P.P12, function() loadstring(game:HttpGet("https://pastefy.app/VlheRB4L/raw"))() end)
-btn("JOIN EMPIRE ⛩️", P.P12, function() loadstring(game:HttpGet("https://pastefy.app/62LGo4kD/raw"))() end)
-btn("ALPHA CASTLE 🏰", P.P12, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Castle-v3/main/CASTLE_OF_MAXU-4.lua"))() end)
-btn("AMUSEMENT PARK 🎢", P.P12, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AMUSEMENT-PARK-/refs/heads/main/MAXU_AMUSEMENT_PARK-1.lua"))() end)
-btn("POOKIE PARK 🎀🏞️", P.P12, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Pookie-park-/refs/heads/main/POOKIE_PARK.lua"))() end)
-
+btn("ALPHA HISTORY 📜", P.P12, function() loadScript("https://pastefy.app/VlheRB4L/raw") end)
+btn("JOIN EMPIRE ⛩️", P.P12, function() loadScript("https://pastefy.app/62LGo4kD/raw") end)
+btn("ALPHA CASTLE 🏰", P.P12, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Castle-v3/main/CASTLE_OF_MAXU-4.lua") end)
+btn("AMUSEMENT PARK 🎢", P.P12, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/AMUSEMENT-PARK-/refs/heads/main/MAXU_AMUSEMENT_PARK-1.lua") end)
+btn("POOKIE PARK 🎀🏞️", P.P12, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Pookie-park-/refs/heads/main/POOKIE_PARK.lua") end)
 -----------------------------------------------------------
 -- ENGINE LOOPS
 -----------------------------------------------------------
