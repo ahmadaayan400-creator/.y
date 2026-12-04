@@ -798,8 +798,16 @@ btn("BACK BANG 🕸️", P.P5, function() loadScript("https://pastefy.app/wdF0Iu
 btn("BANG PANEL 💀", P.P5, function() loadScript("https://pastebin.com/raw/vz2KXR3s") end)
 btn("FACE BANG 👻", P.P5, function() loadScript("https://pastebin.com/raw/y5S28PKH") end)
 btn("MULTI BANG 😫", P.P5, function() loadScript("https://pastebin.com/raw/FrDEuATX") end)
-btn("MUTTHI PANEL 💦", P.P5, function() loadScript("") end)
-
+btn("MUTTHI PANEL 💦", P.P5, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-BANG-/refs/heads/main/deobfuscated.lua%20(17).txt") end)
+btn("MULTI BANG 2💥🕷️ (0.1 delay)", P.P5, function() loadScript("https://pastebin.com/raw/BHYtZjgL") end)
+btn("TXR BANGER 👀💗", P.P5, function() loadScript("https://raw.githubusercontent.com/yelelode/UNO/refs/heads/main/Source.lua2") end)
+btn("0 DELAY BANG 💥🕷️", P.P5, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/0-DELAY/refs/heads/main/AAYAN_GREEN_THEME.lua") end)
+btn("VOICE BANG 🗣️", P.P5, function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/MUSIC-BANG-/refs/heads/main/gistfile1%20(1).txt") end)
+btn("BANGER 4 🔥💢", P.P5, function() loadScript("https://pastebin.com/raw/EgVAYt7U") end)
+btn("BANG R15 👽👺", P.P5, function() loadScript("https://raw.githubusercontent.com/ririantiskid/troll/refs/heads/main/troll") end)
+btn("MINI BANG 😼💎",P.P5,function() loadScript("https://raw.githubusercontent.com/ahmadaayan400-creator/Aa/main/Copy%20of%20AAYAN_GREEN_jekwk3THEME-2.lua") end)
+btn("BANGER 1💀",P.P5,function() loadScript("https://pastebin.com/raw/rnZWws3z") end)
+btn("BANGER 2💀",P.P5,function() loadScript("https://pastebin.com/raw/X73d41m6") end)
 -----------------------------------------------------------
 -- ✨ TAB 6: EXTRA
 -----------------------------------------------------------
